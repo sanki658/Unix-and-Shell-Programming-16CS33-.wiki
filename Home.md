@@ -1,0 +1,17 @@
+Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+command name- ntfs-3g.secaudit
+
+command description-   displays the ownership and permissions  of  a  set  of
+       files  on  an NTFS file system, and checks their consistency. It can be
+       started in terminal mode only (no graphical user  interface  is  avail‐
+       able.)
+
+       When  a volume is required, it has to be unmounted, and the command has
+       to be issued as root. The volume can be either a block device  (i.e.  a
+       disk partition) or an image file.
+
+       When  acting on a directory or volume, the command may produce a lot of
+       information. It is therefore advisable to redirect the output to a file
+       or pipe it to a text editor for examination.
+
+Explanation of output-  displays the ownership and permissions of a set of files on an NTFS file system
