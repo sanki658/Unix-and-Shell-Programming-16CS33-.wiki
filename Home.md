@@ -15,3 +15,4 @@ command description-   displays the ownership and permissions  of  a  set  of
        or pipe it to a text editor for examination.
 
 Explanation of output-  displays the ownership and permissions of a set of files on an NTFS file system
+![](https://github.com/sanki658/Unix-and-Shell-Programming-16CS33-/blob/master/Screenshot%20from%202018-09-15%2016-59-08.png)
