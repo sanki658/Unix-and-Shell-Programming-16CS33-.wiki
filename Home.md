@@ -42,3 +42,4 @@ command description- volume [directory]
               directory.
 
 Explanation of output-  displays the  backup ACLs of a set of files on an NTFS file system
+![](https://github.com/sanki658/Unix-and-Shell-Programming-16CS33-/blob/master/Screenshotb%20%20from%202018-09-21%2012-13-17.png)
