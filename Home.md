@@ -31,4 +31,12 @@ command description-  volume
               When errors are signalled, it is advisable to repair the volume with an appropriate
               tool (such as chkdsk on Windows.)
 
+Explanation of output- https://github.com/sanki658/Unix-and-Shell-Programming-16CS33-/blob/master/Screenshota%20from%202018-09-21%2012-10-09.png
+
+command name- ntfs-3g.secaudit -b
+
+command description- volume [directory]
+              Recursively extracts to standard output the  NTFS  ACLs  of  files  in  volume  and
+              directory.
+
 Explanation of output-
