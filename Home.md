@@ -32,6 +32,7 @@ command description-  volume
               tool (such as chkdsk on Windows.)
 
 Explanation of output-  displays the full auditing of security data  of a set of files on an NTFS file system
+![](https://github.com/sanki658/Unix-and-Shell-Programming-16CS33-/blob/master/Screenshota%20from%202018-09-21%2012-10-09.png)
 
 
 command name- ntfs-3g.secaudit -b
